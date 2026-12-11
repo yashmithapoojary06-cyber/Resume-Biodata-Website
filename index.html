@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Resume | Yashmitha</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">MyProfile</a>
+      <div class="nav-links">
+        <a class="active" href="index.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="avatar">YN</div>
+      <div>
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Yashmitha</h1>
+        <p class="subtitle">Student | Aspiring Web Developer</p>
+        <p class="intro">A motivated and enthusiastic student interested in learning new technologies and developing useful solutions.</p>
+        <button class="primary-btn" id="printResume" type="button">Print Resume</button>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <div class="main-column">
+        <section class="card">
+          <h2>Career Objective</h2>
+          <p>To obtain an opportunity where I can apply my knowledge, improve my technical skills and contribute to the growth of an organization.</p>
+        </section>
+
+        <section class="card">
+          <h2>Educational Qualifications</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td>BE / CSE</td><td>Canara Enginnering College</td><td>2026–Present</td><td>Studying</td></tr>
+                <tr><td>PUC / 12th</td><td>Sri Rama Kalladka PU College</td><td>2024</td><td>85%</td></tr>
+                <tr><td>SSLC / 10th</td><td>Sri Rama High School</td><td>2022</td><td>89.64%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Technical Skills</h2>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>jQuery</span><span>Python</span><span>Java</span>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Projects</h2>
+          <h3>Personal Website</h3>
+          <p>Designed a responsive website using HTML, CSS, JavaScript and jQuery.</p>
+          <h3>Academic Project</h3>
+          <p>LeakLoop — Campus Water Leak Reporting & Fix Management</p>
+        </section>
+      </div>
+
+      <aside class="side-column">
+        <section class="card">
+          <h2>Contact</h2>
+          <ul class="detail-list">
+            <li><strong>Email</strong><span>yashmithapoojary06@gmail.com</span></li>
+            <li><strong>Phone</strong><span>+91 8073563169</span></li>
+            <li><strong>Location</strong><span>Karnataka,India</span></li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>Strengths</h2>
+          <ul class="simple-list">
+            <li>Quick learner</li><li>Teamwork</li><li>Communication</li><li>Problem solving</li>
+          </ul>
+        </section>
+        <section class="card">
+          <h2>Languages</h2>
+          <p>English · Kannada · Tulu</p>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Yashmitha · Personal Resume Website</footer>
+  <script src="script.js"></script>
+</body>
+</html>
