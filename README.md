@@ -64,8 +64,8 @@ Replace `YOUR-USERNAME` with your GitHub username.
 
 ## Author
 
-**Name:** Your Name
+**Name:** Yashmitha
 
-**Course:** Your Course Name
+**Course:** CSE
 
-**College:** Your College Name
+**College:** Canara Engineering College
